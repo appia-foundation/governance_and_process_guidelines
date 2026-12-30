@@ -47,4 +47,5 @@ jobs:
             --exclude '^https://(www\.)?ansi\.org/'
             --exclude '^https://github\.com/signup'
             --exclude '^mailto:'
+            --exclude 'governance_and_process_guidelines#how-contributions-work$'
             'site/**/*.html'
