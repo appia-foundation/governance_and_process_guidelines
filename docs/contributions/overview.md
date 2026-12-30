@@ -3,8 +3,6 @@ sidebar_position: 1
 title: Contributions Overview
 ---
 
-import ContributionFlow from '@site/src/components/ContributionFlow';
-
 ## Why contributions matter
 
 Contributions are how a specification is built. Every clause in an Appia specification starts as a Member's contribution, and every Member's contribution is handled the same way: registered, circulated, presented by its author, decided by the Working Group and given a recorded outcome. That is what makes the result a consensus of the WG rather than the view of whoever holds the pen.
@@ -65,7 +63,7 @@ If a repository you work in has no Contribution form, ask the [Repository Admini
 
 ## The lifecycle
 
-<ContributionFlow />
+The nine steps, from raising a contribution to approval into the baseline, are on the [home page](/#how-contributions-work): select any step to open it.
 
 ## In this section
 

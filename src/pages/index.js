@@ -5,7 +5,6 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
 import ContributionFlow from '@site/src/components/ContributionFlow';
-import MeetingCycle from '@site/src/components/MeetingCycle';
 
 import styles from './index.module.css';
 
@@ -159,7 +158,6 @@ const TOC = [
   {id: 'about', label: 'About this guide'},
   {id: 'how-contributions-work', label: 'How a contribution moves'},
   {id: 'where-are-you', label: 'Where are you?'},
-  {id: 'meeting-cycle', label: 'The meeting cycle'},
   {id: 'explore', label: 'Governance and reference'},
 ];
 
@@ -224,7 +222,6 @@ export default function Home() {
           <About />
           <ContributionFlow />
           <Situations />
-          <MeetingCycle />
           <Sections />
         </div>
       </main>

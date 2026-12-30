@@ -138,10 +138,10 @@ export const STEPS = [
     stage: 3,
     title: 'Approve into the baseline',
     actor: 'wg',
-    summary: 'The WG approves the updated draft; a Chair merges.',
+    summary: 'The WG approves the updated draft; the Chair or Vice Chair merges.',
     todo: [
       'The WG approves the updated working draft as the new baseline (Draft Deliverable).',
-      'A Chair applies the approval label and merges, then records the new baseline version.',
+      'Only the Chair or Vice Chair merges into dev, after WG approval with no objections, and records the new baseline version.',
       'The next round of contributions is made against that new baseline.',
     ],
     links: [

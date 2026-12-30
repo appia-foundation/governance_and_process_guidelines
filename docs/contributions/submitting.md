@@ -46,14 +46,14 @@ By submitting, you confirm you have the right to contribute the material ([Proje
 
 ## Deadlines
 
-| What | When | |
-| --- | --- | --- |
-| Contribution for **discussion** at a meeting, including any that needs a **decision** | By **7 calendar days** before the meeting (for example, by the end of Tuesday for a meeting the following Tuesday), so it can be circulated to members | **[TO CONFIRM]** |
-| **Revised** version of an on-time contribution | Up to **2 working days** before the meeting, with changes marked | **[TO CONFIRM]** |
-| Contribution submitted **after the deadline** | Taken as a late item, for information only | |
-| **In-person meeting** | Contributions by **14 calendar days** before the meeting | **[TO CONFIRM]** |
+<Facts items={[
+  {value: '7 days', label: 'Contribution deadline', note: 'Calendar days before the meeting, for discussion or decision [TO CONFIRM]'},
+  {value: '14 days', label: 'In-person meetings', note: 'Calendar days before the meeting [TO CONFIRM]'},
+  {value: '2 working days', label: 'Revised versions', note: 'Of an on-time contribution, with changes marked [TO CONFIRM]'},
+  {value: 'Late', label: 'After the deadline', note: 'Taken as a late item, for information only'},
+]} />
 
-Meeting notices must state the deadline as a date and time in UTC. If no time is stated, the deadline is 23:59 UTC on the deadline date. See [The meeting cycle](../meetings/cycle.md).
+For example, for a meeting on a Tuesday, contributions are due by the end of the Tuesday before. Meeting notices must state the deadline as a date and time in UTC. If no time is stated, the deadline is 23:59 UTC on the deadline date. See [The meeting cycle](../meetings/cycle.md).
 
 ### Late contributions
 

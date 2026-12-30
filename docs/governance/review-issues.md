@@ -9,14 +9,6 @@ import QuickGuide from '@site/src/components/QuickGuide';
   who="WG Chair or Task Force Lead opens and closes it; all participants comment"
   when="Any time the group is asked to review, comment, object or vote outside a meeting"
   goal="One public place for every comment, a fixed closing date, and a recorded response to each comment"
-  steps={[
-    {text: 'Open a GitHub issue for the item using the Review or Electronic vote template. State the question, the material and the closing date and time.', email: {label: 'Templates', to: '/docs/templates/review-issue'}},
-    {text: 'Email the WG list with the link. The email carries no material and asks for no replies.', email: {label: 'Email E4', to: '/docs/templates/emails#e4-review-or-call-for-consensus'}},
-    {text: 'Participants comment, object or vote on the issue before the closing date. Comments sent by email are not counted.'},
-    {text: 'At the closing date, the Chair or lead posts a closing comment and locks the issue. No further comments are accepted.'},
-    {text: 'The Chair or lead reviews every comment and records a response to each on the issue.'},
-    {text: 'The outcome is recorded on the issue and in the next minutes. The issue is closed.', email: {label: 'Email E6', to: '/docs/templates/emails#e6-review-closed-outcome'}},
-  ]}
   trouble={[
     'Someone replies by email: ask them to post the comment on the issue before the closing date.',
     'A comment arrives after the issue is locked: it is not considered in this review. It can be raised as a new contribution.',

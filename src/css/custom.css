@@ -287,3 +287,5 @@ article .badge, .markdown strong { letter-spacing: 0; }
 }
 /* Long site name: keep it on one line without truncation */
 .navbar__title { font-size: 0.95rem; max-width: none; overflow: visible; }
+/* Below 1440px there is not room for the full site name beside the menu: show the logo only */
+@media (max-width: 1440px) { .navbar__title { display: none; } }

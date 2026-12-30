@@ -14,7 +14,7 @@ export default function QuickGuide({who, when, goal, steps, next, trouble}) {
         <div><span className={styles.k}>When</span><span className={styles.v}>{when}</span></div>
         <div className={styles.goal}><span className={styles.k}>Goal</span><span className={styles.v}>{goal}</span></div>
       </div>
-      <ol className={styles.steps}>
+      {steps && steps.length > 0 && <ol className={styles.steps}>
         {steps.map((s, i) => (
           <li key={s.text}>
             <span className={styles.n}>{i + 1}</span>
@@ -26,7 +26,7 @@ export default function QuickGuide({who, when, goal, steps, next, trouble}) {
             </span>
           </li>
         ))}
-      </ol>
+      </ol>}
       {trouble && trouble.length > 0 && (
         <div className={styles.trouble}>
           <strong>If it goes wrong</strong>

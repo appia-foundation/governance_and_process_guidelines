@@ -9,13 +9,6 @@ import QuickGuide from '@site/src/components/QuickGuide';
   who="WG Chair, with all participants"
   when="Whenever the WG must agree something: a baseline, a contribution, a comment disposition, an agenda"
   goal="A decision taken by the right body, by the right method, with a record anyone can audit"
-  steps={[
-    {text: 'State the question and the proposed outcome in words that can be minuted.'},
-    {text: 'Call for objections. Give objectors time to state their reasons and the group time to respond.'},
-    {text: 'No sustained objection: declare Consensus and record it.'},
-    {text: 'Sustained objection that cannot be resolved: allow more time, revise the proposal, or move to a Supermajority Vote.'},
-    {text: 'Record the outcome, any objections and the reasons in the minutes and on the GitHub issue.'},
-  ]}
   trouble={[
     'Attendance is low and the item is contested: defer it, or confirm the decision by a call for consensus in a GitHub issue.',
     'A participant states that the process was not followed: pause, check, and minute the concern. See the end of this page.',

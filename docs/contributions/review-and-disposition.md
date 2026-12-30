@@ -9,13 +9,6 @@ import QuickGuide from '@site/src/components/QuickGuide';
   who="WG Chair, editors, contributors and participants"
   when="Between the contribution deadline and the decision"
   goal="Every contribution and comment heard, considered and given a recorded outcome with a reason"
-  steps={[
-    {text: 'Participants review the contribution and comment on the GitHub issue before the meeting.'},
-    {text: 'Editors prepare an analysis: how it fits the baseline, overlaps with other contributions, and a suggested way forward. Posted on the issue before the meeting.'},
-    {text: 'The contributor presents. Questions and editors\' analysis are discussed in the meeting.'},
-    {text: 'The Chair proposes an outcome and checks for consensus.'},
-    {text: 'The outcome and reason are recorded in the minutes and on the issue, with a status label.'},
-  ]}
   next={{label: 'What editors may and may not do', to: '/docs/roles/editors'}}
 />
 

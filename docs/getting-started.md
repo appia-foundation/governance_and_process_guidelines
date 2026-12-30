@@ -20,13 +20,7 @@ Appia Working Groups develop specifications by consensus. This guide sets out ho
 
 ## How a contribution moves {#how-a-contribution-moves}
 
-<Flow label="How a contribution moves" steps={[
-  {title: 'Register it', role: 'contrib', text: 'Contribution issue, 7 days before the meeting', to: '/docs/contributions/submitting'},
-  {title: 'On the agenda', role: 'chair', text: 'Every on-time contribution is listed', to: '/docs/meetings/agenda'},
-  {title: 'Present and decide', role: 'wg', text: 'Consensus, or a vote if needed', to: '/docs/governance/decision-making'},
-  {title: 'Record it', role: 'chair', text: 'Minutes and the issue', to: '/docs/meetings/minutes'},
-  {title: 'Into the baseline', role: 'editor', text: 'Implemented, approved, merged', to: '/docs/governance/baseline'},
-]} />
+The nine steps, from raising a contribution to approval into the baseline, are on the [home page](/#how-contributions-work): select any step to open it.
 
 ## Ground rules {#ground-rules}
 

@@ -30,12 +30,7 @@ See the [branch model](overview.md#branches). In short: work happens on task for
 
 ## From contribution to baseline
 
-1. **Contribution issue** opened, linked to a pull request into the spec branch if it proposes text.
-2. **Decision** at the WG; issue labelled and commented.
-3. **Editors implement** the decision on the spec branch, in a pull request that says "Implements #NN" or "Closes #NN". The contributor reviews it.
-4. **Request WG approval**: when the working draft should become the new baseline, the editors open a Request WG approval issue and a pull request from the spec branch into `dev`.
-5. **WG approves** with no objections; the Chair or Vice Chair records the date, applies `wg-approved` and merges into `dev`.
-6. **Announce** the new baseline version.
+The six steps, from issue to merge into `dev`, are shown on [Working in GitHub](overview.md#from-issue-to-baseline). Editors use the **Request WG approval** issue form to ask the WG to approve a specification branch into `dev`.
 
 ## Pull requests from contributors
 
