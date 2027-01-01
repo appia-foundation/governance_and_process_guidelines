@@ -45,7 +45,7 @@ const SECTIONS = [
   {kicker: 'Governance', title: 'How Appia is organised', description: 'The Steering Committee, Working Groups and task forces, and who decides what.', to: '/docs/governance/structure'},
   {kicker: 'Governance', title: 'Roles and responsibilities', description: 'Chair, Vice Chair, task force leads, editors and contributors, and how they are appointed.', to: '/docs/roles'},
   {kicker: 'Governance', title: 'Membership Agreement Package', description: 'The full text Members sign, with every clause this guide cites. Downloadable.', to: '/docs/governance/membership-agreement'},
-  {kicker: 'GitHub', title: 'Working in GitHub', description: 'From issue to baseline, branches, issue forms, and a quick reference.', to: '/docs/github/overview'},
+  {kicker: 'GitHub', title: 'Working in GitHub', description: 'Six clickable steps from issue to baseline, and how-to cards for every task.', to: '/docs/github/overview'},
   {kicker: 'Reference', title: 'Templates', description: 'Agenda, minutes, contribution, review and email templates.', to: '/docs/templates'},
   {kicker: 'Reference', title: 'FAQ', description: 'Short answers to the questions that come up most, with search.', to: '/docs/reference/faq'},
   {kicker: 'Reference', title: 'Glossary', description: 'Defined terms from the Charter and this guide.', to: '/docs/reference/glossary'},

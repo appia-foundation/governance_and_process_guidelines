@@ -18,7 +18,7 @@ The site uses the same Docusaurus setup and look as [Membership-Support](https:/
 | `docs/roles/` | Roles and responsibilities: responsibility matrix and one page per role |
 | `docs/contributions/` | Overview, submitting, review and disposition |
 | `docs/meetings/` | Meeting cycle, agenda, running the meeting, minutes |
-| `docs/github/` | Where things live; GitHub quick reference; issues, labels and branches |
+| `docs/github/` | Working in GitHub (clickable issue-to-baseline steps and task cards) and the Member Test Repository |
 | `docs/templates/` | Agenda, minutes, contribution (including an issue form), comment resolution table, emails |
 | `docs/reference/` | FAQ, sources and rule map, glossary, points to confirm |
 | `src/components/ContributionFlow/steps.js` | The nine contribution steps shown on the home page |

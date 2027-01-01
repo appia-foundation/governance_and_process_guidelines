@@ -33,7 +33,7 @@ If contributions target different versions, or a new draft supersedes the agreed
 | **Final Deliverable** | Approved by the Steering Committee, **no sooner than 30 days** after WG approval | Steering Committee | SC decision; merged to `main`; release tag | [Appendix A §4.3](membership-agreement.md#app-a-4-3) |
 | **Publication** | Published with the licence terms and disclaimers | Project Chairperson | GitHub Release | [Appendix A §4.4](membership-agreement.md#app-a-4-4) |
 
-[Non-Substantive Changes](membership-agreement.md#app-a-6-9) (grammar, spelling, typography, formatting, or explanatory text that does not affect technical implementation) may be approved by the Steering Committee immediately after WG approval, without the 30-day period ([Appendix A §4.6](membership-agreement.md#app-a-4-6)) **(Charter)**. The repository mapping of these stages to branches and labels is in [Issues, labels and branches](../github/workflow.md).
+[Non-Substantive Changes](membership-agreement.md#app-a-6-9) (grammar, spelling, typography, formatting, or explanatory text that does not affect technical implementation) may be approved by the Steering Committee immediately after WG approval, without the 30-day period ([Appendix A §4.6](membership-agreement.md#app-a-4-6)) **(Charter)**. The repository mapping of these stages to branches and labels is in [Issue labels explained](../github/overview.md#issue-status).
 
 ## Establishing the first baseline
 

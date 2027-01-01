@@ -31,7 +31,7 @@ Editors (and co-editors) are custodians of one specification's text. They keep t
 
 ### Issues and comments
 
-- Triage issues for the specification and set their status labels. See [Issues, labels and branches](../github/workflow.md).
+- Triage issues for the specification and set their status labels. See [Issue labels explained](../github/overview.md#issue-status).
 - Propose resolutions in a [comment resolution table](../templates/comment-resolution.md) for formal reviews; the WG confirms technical resolutions.
 
 ## Authority
@@ -61,5 +61,5 @@ Editors may meet to prepare drafts, triage and plan. These are working sessions,
 
 - [Review and disposition](../contributions/review-and-disposition.md): how contributions are presented, decided and recorded.
 - [A new draft from the editors](../governance/baseline.md#a-new-draft-from-the-editors): conditions for restructuring a specification.
-- [GitHub quick reference: for editors](../github/how-to.md#for-editors).
+- [Working in GitHub: for editors](../github/overview.md#for-editors).
 - The Editors' guide in the `core-specifications` repository (`docs/editors-guide.md`).

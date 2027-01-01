@@ -69,7 +69,7 @@ A template is on [Comment resolution](../templates/comment-resolution.md).
 
 ## Afterwards
 
-- The Chair records the decision on the issue (outcome, reason, date, link to minutes) and sets the [status label](../github/workflow.md#issue-status).
+- The Chair records the decision on the issue (outcome, reason, date, link to minutes) and sets the [status label](../github/overview.md#issue-status).
 - For accepted contributions, the editors open a pull request that references the issue ("Implements #NN") and ask the contributor to confirm it reflects the decision.
 - The issue is closed when the pull request is merged into the working draft, or with the outcome if not accepted.
 - **Comments carry forward.** When a contribution is revised or merged with another, or the text is restructured, comments already made on it are carried forward and answered, not lost. A restructured draft shows where earlier accepted changes and open contributions ended up (see [The baseline](../governance/baseline.md#a-new-draft-from-the-editors)).

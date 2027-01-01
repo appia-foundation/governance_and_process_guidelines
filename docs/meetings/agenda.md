@@ -55,4 +55,4 @@ Each contribution item must show: the issue number and title, the contributor, t
 
 - Posted as a GitHub issue (or Discussion) in the specification repository, using the [agenda template](../templates/agenda.md), with links to each contribution issue. **[TO CONFIRM: issue or Discussions]**
 - Linked from the meeting notice and the email to the WG list.
-- The **WG agenda** view of the project board (issues labelled `status:needs-wg-decision`) shows what is awaiting a decision, and should match the agenda. See [Issues, labels and branches](../github/workflow.md#issue-status).
+- The **WG agenda** view of the project board (issues labelled `status:needs-wg-decision`) shows what is awaiting a decision, and should match the agenda. See [Issue labels explained](../github/overview.md#issue-status).

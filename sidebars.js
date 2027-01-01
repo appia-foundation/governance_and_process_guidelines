@@ -50,8 +50,9 @@ const sidebars = {
     {
       type: 'category',
       label: 'Working in GitHub',
+      link: {type: 'doc', id: 'github/overview'},
       collapsed: true,
-      items: ['github/overview', 'github/how-to', 'github/workflow', 'github/member-test-repository'],
+      items: ['github/member-test-repository'],
     },
     {
       type: 'category',

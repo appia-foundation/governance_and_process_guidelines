@@ -40,6 +40,19 @@ const config = {
   ],
 
   // Site-wide search box in the navbar (built at compile time; no external service).
+  plugins: [
+    [
+      '@docusaurus/plugin-client-redirects',
+      {
+        // Pages folded into "Working in GitHub": keep old links working.
+        redirects: [
+          {from: '/docs/github/how-to', to: '/docs/github/overview'},
+          {from: '/docs/github/workflow', to: '/docs/github/overview'},
+        ],
+      },
+    ],
+  ],
+
   themes: [
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),

@@ -24,7 +24,7 @@ import QuickGuide from '@site/src/components/QuickGuide';
 
 **In the GitHub repository for the specification, as an issue.** For the core specifications that is `appia-foundation/core-specifications`; for a task force, the task force's repository (for example `appia-foundation/TF-Conformity-Assessment`).
 
-- Contributions must use the **Contribution** issue form. Select **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to members for review. See the [GitHub quick reference](../github/how-to.md#raise-an-issue-using-a-template).
+- Contributions must use the **Contribution** issue form. Select **which specification** it is made against; that specification's lead is assigned automatically, and the issue is circulated to members for review. See [Raise an issue using a form](../github/overview.md#raise-an-issue-using-a-template).
 - The material may be in the issue, in a linked pull request, or in an attached or linked document (Markdown, Word, PDF or Google Doc). For text changes a pull request against the specification branch is recommended, because the change is exact and reviewable line by line.
 - Announce it to the WG list with a link. The contribution itself must not be sent only by email or to individuals: email is for notification, the repository is the record. A document shared only on a drive or by email, with no issue, is not on the record and is not a contribution for the meeting.
 
